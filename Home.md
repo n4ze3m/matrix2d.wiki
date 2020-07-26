@@ -8,3 +8,4 @@ Well since most of us tend to forgetthe various library functions and end up wri
 
 ## Dart problems with matrix2d
 
++ [Describing a Matrix](https://github.com/BuckthornInc/matrix2d/wiki/Describing-a-Matrix)
